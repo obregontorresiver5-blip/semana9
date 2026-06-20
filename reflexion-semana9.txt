@@ -1,0 +1,9 @@
+1. Express simplifica mucho crear servidores vs usar solo http de Node.js
+2. Las rutas GET responden con texto plano o JSON según use res.send o res.json
+3. El puerto es clave: sin el 3000 el navegador no encuentra el servidor
+4. Los logs ayudan a saber si el servidor inició bien o hay errores
+5. Node.js + Express es la base de muchas APIs reales
+6. Entendí que el servidor siempre debe estar corriendo para responder
+7. El JSON es el formato estándar para APIs y apps móviles
+8. Esta actividad me sirve para entender el backend de apps que uso diario
+9. Me gustaría aprender a conectar este servidor a una base de datos después

@@ -1,0 +1,5 @@
+Sistema Operativo: Es la base que gestiona hardware y software. Ej: Android/Linux en el celular
+Node.js: Entorno de ejecución que permite correr JavaScript fuera del navegador
+Aplicación Express: Es server.js, define las rutas / y /estado y las respuestas
+Puerto 3000: Puerta de entrada donde el servidor escucha peticiones HTTP
+Logs: Mensajes en consola como Servidor ejecutándose en puerto 3000 para monitorear
